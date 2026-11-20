@@ -1,5 +1,6 @@
 import PublicHeader from '@/components/PublicHeader'
 import FadeIn from '@/components/FadeIn'
+import RetourNoceItem from './RetourNoceItem'
 
 const programme = [
   {
@@ -22,11 +23,7 @@ const programme = [
     titre: 'Dîner',
     description: 'Ouverture du bal et soirée — Manoir de Kerleguer',
   },
-  {
-    heure: '12h00',
-    titre: 'Retour de noce',
-    description: 'Dimanche 20 juin — Manoir de Kerleguer, Lieu dit Kerleguer, 29200 Brest',
-  },
+  // Le retour de noce n'est volontairement pas ici : voir RetourNoceItem (réservé aux invités autorisés)
 ]
 
 const lieux = [
@@ -73,6 +70,7 @@ export default function MariagePage() {
                     <p className="text-base text-[#D98287] mt-1 leading-relaxed">{item.description}</p>
                   </li>
                 ))}
+                <RetourNoceItem />
               </ol>
             </section>
           </FadeIn>

@@ -4,8 +4,8 @@ import { jwtVerify } from 'jose'
 const SECRET = new TextEncoder().encode(process.env.JWT_SECRET!)
 
 // Seules routes API accessibles sans session admin : le login lui-même,
-// et le RSVP public (authentifié par son propre token UUID, pas par ce cookie).
-const PUBLIC_API_PATHS = ['/api/auth/login', '/api/rsvp']
+// le RSVP public et le programme personnalisé (authentifiés par le token UUID de l'invité, pas par ce cookie).
+const PUBLIC_API_PATHS = ['/api/auth/login', '/api/rsvp', '/api/programme']
 
 function unauthorized(req: NextRequest) {
   if (req.nextUrl.pathname.startsWith('/api/')) {
