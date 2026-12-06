@@ -8,31 +8,30 @@ const temoins = [
     photo: '/mathieu.jpg',
     photoPosition: 'object-[center_20%]',
     role: 'Frère et témoin de Judith',
-    bio: 'Quelques mots sur ce témoin à compléter.',
   },
   {
     prenom: 'Erwan',
+    photo: '/erwann.jpg',
+    photoPosition: 'object-center',
     role: 'Frère et témoin de Yann',
-    bio: 'Quelques mots sur ce témoin à compléter.',
   },
   {
     prenom: 'Nicolas',
+    photo: '/nlr_orange.jpg',
+    photoPosition: 'object-center',
     role: 'Ami et témoin de Yann',
-    bio: 'Quelques mots sur ce témoin à compléter.',
   },
   {
     prenom: 'Aude',
     photo: '/aude.jpg',
     photoPosition: 'object-[center_57%]',
     role: 'Amie et demoiselle d\'honneur de Judith',
-    bio: 'Quelques mots sur cette demoiselle d\'honneur à compléter.',
   },
   {
     prenom: 'Camille',
     photo: '/camille.jpg',
     photoPosition: 'object-[center_15%]',
     role: 'Amie et demoiselle d\'honneur de Judith',
-    bio: 'Quelques mots sur cette demoiselle d\'honneur à compléter.',
   },
 ]
 
@@ -56,7 +55,7 @@ export default function PresentationPage() {
               <div className="flex flex-col sm:flex-row gap-8 items-start">
                 <div className="w-full sm:w-48 h-48 rounded-xl overflow-hidden flex-shrink-0 shadow-sm">
                   <Image
-                    src="/optimizedyannjudith.png"
+                    src="/optimizedyannjudith.jpg"
                     alt="Yann & Judith"
                     width={192}
                     height={192}
@@ -105,7 +104,6 @@ export default function PresentationPage() {
                       </div>
                     )}
                     <p className="text-xs text-[#D98287]">{temoin.role}</p>
-                    <p className="text-base text-[#D98287] leading-loose">{temoin.bio}</p>
                   </div>
                 ))}
               </div>

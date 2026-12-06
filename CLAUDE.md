@@ -276,5 +276,5 @@ sudo certbot renew --dry-run                    # Vérifier le renouvellement au
 sudo nginx -t && sudo systemctl reload nginx    # Après modif de /etc/nginx/sites-available/mariage
 
 # Upload de la photo des mariés sur le VPS
-scp public/optimizedyannjudith.png debian@IP_VPS:~/mariage-app/public/
+scp public/optimizedyannjudith.jpg debian@IP_VPS:~/mariage-app/public/
 ```

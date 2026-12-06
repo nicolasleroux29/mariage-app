@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import PublicHeader from '@/components/PublicHeader'
 import FadeIn from '@/components/FadeIn'
 import RetourNoceItem from './RetourNoceItem'
@@ -33,6 +34,7 @@ const lieux = [
     adresse: 'Rue du Bourg',
     ville: '29830 St-Pabu',
     mapsUrl: 'https://maps.app.goo.gl/3fsxNMAj4qx3ysLQ7',
+    photo: '/eglise.jpg',
   },
   {
     nom: 'Manoir de Kerleguer',
@@ -40,6 +42,7 @@ const lieux = [
     adresse: 'Lieu dit Kerleguer',
     ville: '29200 Brest',
     mapsUrl: 'https://maps.app.goo.gl/yRxfToDrkJFdvZy77',
+    photo: '/manoir.jpg',
   },
 ]
 
@@ -82,8 +85,14 @@ export default function MariagePage() {
               <div className="flex flex-col gap-4">
                 {lieux.map((lieu, i) => (
                   <div key={i} className="bg-white rounded-xl p-8">
-                    <div className="w-full h-40 rounded-lg bg-[#D98287]/10 border border-dashed border-[#D98287]/40 flex items-center justify-center mb-5">
-                      <span className="text-xs text-[#D98287]/60 uppercase tracking-widest">Photo à venir</span>
+                    <div className="relative w-full h-48 sm:h-56 rounded-lg overflow-hidden mb-5">
+                      <Image
+                        src={lieu.photo}
+                        alt={lieu.nom}
+                        fill
+                        sizes="(min-width: 672px) 544px, 100vw"
+                        className="object-cover"
+                      />
                     </div>
                     <p className="text-xs text-[#D98287] uppercase tracking-widest mb-1">{lieu.type}</p>
                     <h3 className="text-base font-medium text-[#E6C771]">{lieu.nom}</h3>
